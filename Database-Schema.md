@@ -23,10 +23,9 @@
 | id      | integer | not null, primary key |
 |  videoURL  | String  | not null, unique  |
 | serviceDay | String      | not null    |
-| user_id | int  | not null, foreign key  |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
-* `userId` references `users` table
+
 
 
  
