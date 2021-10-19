@@ -10,7 +10,7 @@
 | email | String      | not null, unique    |
 | hashedPassword | String      | not null    |
 | superuser | Boolean | not null  |
-| profile_id | int | not null, foreign key  |
+| profile_id | Integer | not null, foreign key  |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
 * email `unique: true`
