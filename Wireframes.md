@@ -2,6 +2,8 @@
 
 ![Screen Shot 2021-10-19 at 11 07 07 AM](https://user-images.githubusercontent.com/32443199/137950756-ace4ded9-e5b4-48cc-861c-03e5503256f4.png)
 
+![Screen Shot 2021-10-19 at 1 47 35 PM](https://user-images.githubusercontent.com/32443199/137972259-1616f2c8-b4d1-492c-8248-5f616e8f3eee.png)
+
 ![Screen Shot 2021-10-19 at 11 07 18 AM](https://user-images.githubusercontent.com/32443199/137950824-ba59ea3d-339e-44e7-8027-6d2dca56094c.png)
 
 ![Screen Shot 2021-10-19 at 11 07 38 AM](https://user-images.githubusercontent.com/32443199/137950951-46766aa5-db51-4697-8cee-8949fe2e769f.png)
