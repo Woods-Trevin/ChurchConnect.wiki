@@ -10,9 +10,11 @@
 | email | String      | not null, unique    |
 | hashedPassword | String      | not null    |
 | superuser | Boolean | not null  |
+| profile_id | int | not null, foreign key  |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
 * email `unique: true`
+* `profile_id` references `profile` table
  
 ## `services`
  
@@ -107,16 +109,16 @@
 * `userId` references `users` table
 
  
-## `reviews`
+## `profile`
  
 | column name       | datatype           | details  |
 | ------------- |:-------------:| -----|
 | id      | integer | not null, primary key |
-| title      | varchar | not null |
-|  content  |    varchar  |  not null |
-| userId |    Integer   |   not null, foreign key  |
-| gameId |    Integer   |   not null, foreign key  |
+| profilePicture  | String | not null |
+| location  | String | not null |
+|  home_church  |  String  |  not null |
+|  bio  |  String  |  not null |
+| user_id |    Integer   |   not null, foreign key  |
 |  created_at | timestamp      | not null    |
 |  updated_at | timestamp      | not null    |
 * `userId` references `users` table
-* `gameId` references `games` table
