@@ -98,7 +98,7 @@
       * So that when I realize I shouldn't have publicly said something, or the Announcement needs to be deleted because of unforseen 
         circumstances, I can easily remove it.
 
-##Comments
+## Comments
 ### Creating Comments
 * As a logged in user, I should be able to post a comment under an announcement I choose.
   * When I'm on the /announcements/:announcementId page:
@@ -122,7 +122,7 @@
       * So that when I realize I should not have said something, I can easily remove it.
 
 
-##Replies
+## Replies
 ### Creating Replies
 * As a logged in user, I should be able to post a reply under a comment under an announcement I choose.
   * When I'm on the /announcements/:announcementId page:
