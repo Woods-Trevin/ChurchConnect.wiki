@@ -21,7 +21,8 @@
       * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to 
+  visit the site as a guest without signing up or logging in.
   * When I'm on either the /signup or /login pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
@@ -75,20 +76,23 @@
     * I can view the ten (Maybe more items can be showed by clicking on a hyperlink/button to show more Announcements) most recently posted 
       Announcements.
       * So I can read and interact with the current Announcements.
-* As a logged in or logged out user, I want to be able to view a specific Announcement and any pertinent information for that Announcement by selecting said Announcement. 
+* As a logged in or logged out user, I want to be able to view a specific Announcement and any pertinent information for that Announcement by 
+  selecting said Announcement. 
   * When I'm on the /announcement page:
     * I can view the content of the Announcement. 
     * I can comment on an Announcement.
     * I can reply to a comment on an Announcement.
 
 ### Updating Announcement
-* As a logged in SuperUser, I want to be able to edit my Announcement by clicking an Edit button associated with the event on the Announcement page. (normal users cannot edit announcements)
+* As a logged in SuperUser, I want to be able to edit my Announcement by clicking an Edit button associated with the event on the Announcement 
+  page. (normal users cannot edit announcements)
   * When I'm on the /announcements/:announcementId page:
     * I can click "Edit" to make changes to Announcements I have created. (Like changing the text and/or title)
       * So that I can fix any errors I make in my Announcement or add more information to an Announcement.
 
 ### Deleting Announcement
-* As a logged in SuperUser, I want to be able to delete my Announcements by clicking a Delete button associated with the Announcement on the /announcements/:announcementId page.
+* As a logged in SuperUser, I want to be able to delete my Announcements by clicking a Delete button associated with the Announcement on the 
+  /announcements/:announcementId page.
   * When I'm on the /announcements/:announcementId page:
     * I can click "Delete" to permanently delete the Announcement I have created.
       * So that when I realize I shouldn't have publicly said something, or the Announcement needs to be deleted because of unforseen 
